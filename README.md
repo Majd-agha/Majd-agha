@@ -101,7 +101,7 @@ English (Fluent) | Arabic (Native)
 
 ---
 
-<p align="center"><i>Open to new opportunities in Network Infrastructure and Cybersecurity</i></p>
+<p align="center"><i>Ready to contribute to any project and open to learning new technologies — actively seeking new opportunities in Network Infrastructure and Cybersecurity.</i></p>
 
 
 ---
