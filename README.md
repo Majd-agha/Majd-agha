@@ -37,7 +37,6 @@ Currently completing a **B.A.S. in Cybersecurity** at George Mason University (G
 ![Fiber Optics](https://img.shields.io/badge/Fiber_Optics-blueviolet?style=flat)
 ![Layer 1/2](https://img.shields.io/badge/Layer_1_%26_2_Networking-gray?style=flat)
 ![Structured Cabling](https://img.shields.io/badge/Structured_Cabling-555?style=flat)
-![BGP/OSPF](https://img.shields.io/badge/BGP_%7C_OSPF_%7C_EIGRP-blue?style=flat)
 
 **Storage & Systems**
 
