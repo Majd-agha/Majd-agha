@@ -102,3 +102,51 @@ English (Fluent) | Arabic (Native)
 ---
 
 <p align="center"><i>Open to new opportunities in Network Infrastructure and Cybersecurity</i></p>
+
+
+---
+
+## Field Work Gallery
+
+<table>
+  <tr>
+    <td><img src="IMG_0094.JPEG" width="270"/></td>
+    <td><img src="IMG_0109.JPEG" width="270"/></td>
+    <td><img src="IMG_0124.JPEG" width="270"/></td>
+  </tr>
+  <tr>
+    <td><img src="IMG_0179.JPEG" width="270"/></td>
+    <td><img src="IMG_0234.JPEG" width="270"/></td>
+    <td><img src="IMG_0345.JPEG" width="270"/></td>
+  </tr>
+  <tr>
+    <td><img src="IMG_0422.JPEG" width="270"/></td>
+    <td><img src="IMG_0531.JPEG" width="270"/></td>
+    <td><img src="IMG_0661.JPEG" width="270"/></td>
+  </tr>
+  <tr>
+    <td><img src="IMG_0949.JPEG" width="270"/></td>
+    <td><img src="IMG_0950.JPEG" width="270"/></td>
+    <td><img src="IMG_1377.JPEG" width="270"/></td>
+  </tr>
+  <tr>
+    <td><img src="IMG_1724.JPEG" width="270"/></td>
+    <td><img src="IMG_2129.JPEG" width="270"/></td>
+    <td><img src="IMG_2478.PNG" width="270"/></td>
+  </tr>
+  <tr>
+    <td><img src="IMG_2769.JPEG" width="270"/></td>
+    <td><img src="IMG_2790.JPEG" width="270"/></td>
+    <td><img src="IMG_2991.JPEG" width="270"/></td>
+  </tr>
+  <tr>
+    <td><img src="IMG_3437.JPEG" width="270"/></td>
+    <td><img src="IMG_3717.JPEG" width="270"/></td>
+    <td><img src="IMG_4566.JPEG" width="270"/></td>
+  </tr>
+  <tr>
+    <td><img src="IMG_6934.JPEG" width="270"/></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
